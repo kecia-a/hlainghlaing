@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Menu</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .header i {
+            font-size: 2.5rem;
+            color: #bb86fc;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #bb86fc;
+            margin: 0;
+        }
+
+        .menu-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 300px;
+            padding: 15px 0;
+            margin: 20px auto;
+            font-size: 1.2rem;
+            color: #ffffff;
+            background-color: #1f1f1f;
+            border: 2px solid #bb86fc;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .menu-button:hover {
+            background-color: #bb86fc;
+            color: #121212;
+            transform: scale(1.05);
+        }
+
+        .menu-button i {
+            font-size: 1.5rem;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 1.2rem;
+            color: #bb86fc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <i class="material-icons">school</i>
+            <h1>StudyNest</h1>
+        </div>
+        <a href="homework.html" class="menu-button">
+            <i class="material-icons">menu_book</i>
+            Homework Tracker
+        </a>
+        <a href="studytimer.html" class="menu-button">
+            <i class="material-icons">timer</i>
+            Study Timer
+        </a>
+        <footer>
+            <p>Name - Hlaing Hlaing Nay Myo</p>
+            <p>Student ID - 240702401879</p>
+        </footer>
+    </div>
+</body>
+</html>
